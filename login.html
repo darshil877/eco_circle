@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login - My App</title>
+    <link rel="stylesheet" href="login-signin.css">
+</head>
+
+<body>
+    <header>
+        <nav class="navbar">
+            <div class="logo">Eco-Circle</div>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="signin.html">sign-in</a></li>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="initiatives.html">Initiatives</a></li>
+                <li><a href="join.html">Join Us</a></li>
+            </ul>
+            <button class="menu-toggle" onclick="toggleMenu()">☰</button>
+        </nav>
+    </header>
+    <div class="container">
+        <div class="form-box">
+            <h2>Welcome Back</h2>
+            <form action="/login-endpoint" method="POST">
+                <div class="input-group">
+                    <label>Email</label>
+                    <input type="email" name="email" placeholder="Enter your email" required>
+                </div>
+                <div class="input-group">
+                    <label>Password</label>
+                    <input type="password" name="password" placeholder="Enter password" required>
+                </div>
+                <button type="submit" class="btn">Login</button>
+            </form>
+            <p>New here? <a href="signin.html">Create an account</a></p>
+        </div>
+    </div>
+    <footer>
+        <p>&copy; 2025 Eco-Circle | Designed with ❤️</p>
+    </footer>
+
+</body>
+
+</html>

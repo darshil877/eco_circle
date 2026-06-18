@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Join Us | Eco-Circle</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="join-style.css">
+</head>
+
+<body>
+  <header>
+    <nav class="navbar">
+      <div class="logo">Eco-Circle</div>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="initiatives.html">Initiatives</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+      <button class="menu-toggle" onclick="toggleMenu()">☰</button>
+    </nav>
+  </header>
+
+  <section id="join-hero">
+    <div class="join">
+      <h2>🤝 Become a Part of the Solution</h2>
+      <p>Your action, big or small, drives our global impact. Join the Eco-Circle community today!</p>
+    </div>
+  </section>
+
+  <section id="join-form-section">
+    <div class="container">
+      <div class="form-container join-form">
+        <h3>Register Your Interest</h3>
+        <form action="#" method="POST">
+          <div class="form-group">
+            <label for="name">Full Name</label>
+            <input type="text" id="name" name="name" required>
+          </div>
+          <div class="form-group">
+            <label for="email">Email Address</label>
+            <input type="email" id="email" name="email" required>
+          </div>
+          <div class="form-group">
+            <label for="location">City/Region</label>
+            <input type="text" id="location" name="location">
+          </div>
+          <div class="form-group">
+            <label for="interest">Area of Interest</label>
+            <select class="join-form" id="interest" name="interest">
+              <option value="general">General Volunteering</option>
+              <option value="tree">Tree Plantation</option>
+              <option value="recycle">Recycling Drives</option>
+              <option value="energy">Renewable Energy</option>
+              <option value="sponsor">Corporate Sponsorship</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label for="message">Tell us why you want to join (optional)</label>
+            <textarea id="message" name="message" rows="4"></textarea>
+          </div>
+          <button type="submit" class="btn">Submit & Join Eco-Circle</button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <p>&copy; 2025 Eco-Circle. Together for a Greener Tomorrow.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+
+</html>
